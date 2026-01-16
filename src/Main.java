@@ -6,6 +6,9 @@ public class Main {
         Author secondAuthor = new Author("Джон", "Сноу");
         Book firstBook = new Book("Как приручить дракона не привлекая внимания санитаров", firstAuthor, 2026);
         Book secondBook = new Book("Пошаговая инструкция захвата воображаемого мира соседа", secondAuthor, 2025);
+        firstBook.setYear(2020);
+        System.out.println(firstBook.toString());
+        System.out.println(secondBook.toString());
     }
 }
 
@@ -41,6 +44,10 @@ class Book{
 
     public void setYear(int year) {
         this.year = year;
+    }
+    public String toString(){
+        String outputResalt = String.format("Название книги: %s | Автор: %s %s | Год издания: %d", name, author.getFirstName(), author.getLastName(), year);
+        return outputResalt;
     }
 }
 class Author{
