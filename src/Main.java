@@ -46,7 +46,7 @@ class Book {
     public void setYear(int year) {
         this.year = year;
     }
-
+    @Override
     public String toString() {
         String outputResalt = String.format("Название книги: %s | Автор: %s %s | Год издания: %d", name, author.getFirstName(), author.getLastName(), year);
         return outputResalt;
